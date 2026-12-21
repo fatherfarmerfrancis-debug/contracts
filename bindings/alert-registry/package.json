@@ -17,7 +17,7 @@
   ],
   "scripts": {
     "generate": "stellar contract bindings typescript --wasm ${WASM:-../../target/wasm32-unknown-unknown/release/alert_registry.wasm} --output-dir ./dist ${CONTRACT_ID:+--contract-id \"$CONTRACT_ID\"} --overwrite",
-    "build": "tsc -p tsconfig.json && tsc -p tsconfig.entry.json",
+    "build": "node init && tsc -p tsconfig.json && tsc -p tsconfig.entry.json",
     "test": "vitest run",
     "prepublishOnly": "npm run generate && npm run build"
   },
