@@ -17,6 +17,8 @@ import re
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 SCAN_DIR = ROOT / "contracts"
 ALLOWLIST = Path(__file__).resolve().parent / "doc_comment_allowlist.txt"
